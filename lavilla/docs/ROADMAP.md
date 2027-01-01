@@ -14,6 +14,7 @@ Probar los bundles como `.mrpack` comunes. Si una combinación falla, mejor sabe
 - [ ] Comprobar las dependencias de cada versión y de cada bundle solo sobre la Base.
 - [ ] Probar en el juego Liviana, Social, Animada, Survival y Tami.
 - [ ] Ver si el servidor se ve bien en Liviana, Social y Survival, que no llevan EMF, ETF ni Continuity. Si no, pasan a la Base.
+- [ ] Probar los mods nuevos, primero 3D Skin Layers y Bobby (PREGUNTAS).
 - [ ] Probar Liviana en una PC floja y anotar FPS y memoria.
 
 **Listo cuando:** las cinco entran al servidor, se ve bien el pack y se escucha la voz.

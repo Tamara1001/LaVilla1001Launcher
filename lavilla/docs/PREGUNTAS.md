@@ -7,8 +7,6 @@ Ninguna frena la Etapa 1. Cada una dice qué se hace si no hay respuesta.
 | Pregunta | Antes de | Si no hay respuesta |
 |---|---|---|
 | ¿JEI queda prendido en Survival? | Etapa 1 | Sí, sin el aviso del chat, en su propio interruptor |
-| ¿Se suman AppleSkin, 3D Skin Layers, Status Effect Bars o Paginated Advancements? Todos tienen versión 26.3 | Etapa 1 | No |
-| ¿Un bundle «Ver más lejos» con Bobby o Distant Horizons? | Etapa 7 | No |
 | ¿Survival lleva emotes? | Etapa 1 | No |
 | ¿Qué otros mods son «Permitidos»? | Etapa 7 | Litematica y gamma-utils |
 | En torneos, ¿qué pasa con Bedrock, Mac y Linux? | Primer torneo con launcher | Lo define cada torneo en sus bases |
@@ -21,6 +19,8 @@ Ninguna frena la Etapa 1. Cada una dice qué se hace si no hay respuesta.
 | Tema | Cómo |
 |---|---|
 | ¿El mapa del mundo de Xaero respeta la regla del servidor que apaga radar y cuevas? | Probarlo en Survival |
+| ¿3D Skin Layers anda con EMF, FA+Player y Touch'n Motion? Hubo choques reportados en versiones viejas | Prenderlo y mirar la skin, los brazos y el pestañeo |
+| ¿Bobby mezcla terreno entre mundos o servidores detrás del proxy? | Pasar del lobby a Survival y volver |
 | ¿El pack del servidor necesita EMF, ETF o Continuity? | Mirar el servidor con la versión Liviana |
 | ¿Prism elige bien Java 25 para 26.3? | Etapa 2, en una PC sin Java |
 | ¿Los canales del Sello pasan por Velocity? | Prueba mínima de la Etapa 4 |

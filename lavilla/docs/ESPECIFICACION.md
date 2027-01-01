@@ -53,6 +53,7 @@ Una versión es una selección inicial de bundles. Después cada quien prende y 
 | Partículas y ambiente | | | ● | | ● |
 | Mundo más lindo | | | ● | | ● |
 | Shaders (instalados, apagados) | | | ● | | ● |
+| Ver más lejos (Bobby) | | | | | ● |
 | Reportar errores (F8) | beta | beta | beta | beta | beta |
 | Permitidos | | | | | |
 

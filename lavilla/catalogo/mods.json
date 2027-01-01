@@ -850,5 +850,53 @@
   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/xmFrv3cZ/xaeroworldmap-fabric-26.3-1.47.10.jar",
   "size": 1488734,
   "26.3": true
+ },
+ {
+  "path": "mods/appleskin-fabric-mc26.3-3.0.10.jar",
+  "version": "3.0.10+mc26.3",
+  "version_id": "PHjDtQay",
+  "hashes": {
+   "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497",
+   "sha512": "17d257af419b7530aa8617c2e8c0e4bbfabcf888f26655790e0188e7957e0bcd931f85f9a4c69fd27e889dee5082cf7b2b8741a14a6ed4425e9ef4bfe13a8b8c"
+  },
+  "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
+  "size": 180194,
+  "26.3": true
+ },
+ {
+  "path": "mods/status-effect-bars-1.0.12.jar",
+  "version": "1.0.12",
+  "version_id": "aAXJqboy",
+  "hashes": {
+   "sha1": "f29719c3101ebe009dae76bca5215cf7482f8b9c",
+   "sha512": "fc82971d4e91b3e1c0e2919267f16fb29d0690ca1765bae160628b7e6d8552c4c724143b6172e27b4b9d7c8e70fc64bdf428b60e954fa6adc7ae56a6af5abf0b"
+  },
+  "url": "https://cdn.modrinth.com/data/x02cBj9Y/versions/aAXJqboy/status-effect-bars-1.0.12.jar",
+  "size": 44942,
+  "26.3": true
+ },
+ {
+  "path": "mods/skinlayers3d-fabric-1.12.0-mc26.3.jar",
+  "version": "1.12.0",
+  "version_id": "Dt9uLOmM",
+  "hashes": {
+   "sha1": "06f985924f9aff15ce3c65b4fa70f262ad08eacf",
+   "sha512": "1dde7d0d01bb11019ed52094e09903a75f77f1d12a4c892523f78ae96afd6d5aac585fc111321810c5c5ddb66034f67e7935ec0861a6cd7bca06313993fc4ef8"
+  },
+  "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/Dt9uLOmM/skinlayers3d-fabric-1.12.0-mc26.3.jar",
+  "size": 1892876,
+  "26.3": true
+ },
+ {
+  "path": "mods/bobby-5.2.17+mc26.3.jar",
+  "version": "5.2.17+mc26.3",
+  "version_id": "qMenNNJu",
+  "hashes": {
+   "sha1": "77826698128c05f66b0ff6f948a33176de503c29",
+   "sha512": "2db7f3d13a55ffd30d1f7f1e9cf29f8944c31c7af3c92b816b18341d5bdd3e8b744c0e5f1112c665aeae2156e4617ab5dcf1f8b9953a2c19d1b15ef9e82e593f"
+  },
+  "url": "https://cdn.modrinth.com/data/M08ruV16/versions/qMenNNJu/bobby-5.2.17%2Bmc26.3.jar",
+  "size": 867786,
+  "26.3": true
  }
 ]
