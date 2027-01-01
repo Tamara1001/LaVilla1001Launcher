@@ -1,0 +1,79 @@
+{
+  "formato": 1,
+  "estado": "borrador: sin probar por separado",
+  "versiones": [
+    { "id": "liviana", "nombre": "Liviana", "descripcion": "Para PCs flojas: optimización y voz.", "bundles": ["voz"] },
+    { "id": "social", "nombre": "Social", "descripcion": "Voz, gestos y comodidades.", "recomendada": true, "bundles": ["voz", "emotes", "comodidades"] },
+    { "id": "animada", "nombre": "Animada", "descripcion": "Animaciones, partículas y un mundo más lindo.", "bundles": ["voz", "emotes", "comodidades", "jugador", "criaturas", "particulas", "mundo", "shaders"] },
+    { "id": "survival", "nombre": "Survival", "descripcion": "Minimapa, recetas y comodidades para Survival.", "bundles": ["voz", "comodidades", "survival"] },
+    { "id": "tami", "nombre": "Tami", "descripcion": "Todo junto, como juega Tamara.", "bundles": ["voz", "emotes", "comodidades", "survival", "jugador", "criaturas", "particulas", "mundo", "shaders"] }
+  ],
+  "soloBeta": ["reportes"],
+  "bundles": [
+    {
+      "id": "base", "nombre": "Base", "fijo": true,
+      "descripcion": "Más FPS y menos espera.",
+      "archivos": ["sodium-fabric", "sodium-extra", "reeses-sodium-options", "lithium", "ferritecore", "entityculling", "ImmediatelyFast", "krypton", "dynamic-fps", "moreculling", "modernfix", "BadOptimizations", "Ixeris", "bbe-fabric", "particle_core", "modmenu", "LowOnFire"]
+    },
+    {
+      "id": "voz", "nombre": "Voz",
+      "descripcion": "Hablá con quien tenés cerca.",
+      "archivos": ["plasmovoice"]
+    },
+    {
+      "id": "emotes", "nombre": "Emotes",
+      "descripcion": "Gestos y bailes.",
+      "archivos": ["emotecraft"]
+    },
+    {
+      "id": "comodidades", "nombre": "Comodidades",
+      "descripcion": "Zoom, caras en el chat, capas y búsqueda de teclas.",
+      "archivos": ["zoomify", "chat_heads", "Controlling", "BetterF3", "capes-"]
+    },
+    {
+      "id": "survival", "nombre": "Survival",
+      "descripcion": "Minimapa y recetas.",
+      "archivos": ["xaerominimap", "jei-"]
+    },
+    {
+      "id": "jugador", "nombre": "Animaciones del jugador",
+      "descripcion": "Tu personaje se mueve con más vida.",
+      "archivos": ["entity_model_features", "entity_texture_features", "notenoughanimations", "emf_compat_core", "emf_compat_not_enough", "waveycapes", "FreshAnimations_", "FA+Player-"],
+      "pendientes": ["Touch'n Motion: falta resolver cómo distribuirlo"]
+    },
+    {
+      "id": "criaturas", "nombre": "Criaturas animadas",
+      "descripcion": "Animales y monstruos con animaciones nuevas.",
+      "archivos": ["entity_model_features", "entity_texture_features", "FreshAnimations_", "FA+Creepers", "FA+Spiders", "FA+Details", "FA+Emissive", "golems-refreshed", "Fox_Refreshed", "Fresh Skeleton Physics", "Enhanced Shulkers"]
+    },
+    {
+      "id": "particulas", "nombre": "Partículas y ambiente",
+      "descripcion": "Lluvia, estelas en el agua y detalles.",
+      "archivos": ["visuality", "wakes", "SubtleEffects", "particlerain", "elytratrails"]
+    },
+    {
+      "id": "mundo", "nombre": "Mundo más lindo",
+      "descripcion": "Luces en la mano, vidrios unidos, camas, cultivos y portales.",
+      "archivos": ["lambdynamiclights", "continuity", "Glowy Nether", "Dimanic Beds", "Fancy Crops"]
+    },
+    {
+      "id": "shaders", "nombre": "Shaders",
+      "descripcion": "Quedan instalados y apagados: se prenden con K.",
+      "archivos": ["iris-fabric", "ComplementaryReimagined", "BSL_"]
+    },
+    {
+      "id": "reportes", "nombre": "Reportar errores",
+      "descripcion": "F8 para marcar un error.",
+      "archivos": [],
+      "pendientes": ["marcas: mod propio, va en las releases"]
+    },
+    {
+      "id": "permitidos", "nombre": "Permitidos", "aviso": true,
+      "descripcion": "Mods que autoriza el Staff.",
+      "archivos": [],
+      "pendientes": ["Litematica, MaLiLib y gamma-utils: sin probar"]
+    }
+  ],
+  "librerias": ["fabric-api", "fabric-language-kotlin", "cloth-config", "yet_another_config_lib", "fzzy_config", "architectury", "placeholder-api", "PlayerAnimationLib", "mezz_config", "Searchables", "baguettelib", "ForgeConfigAPIPort"],
+  "sinUsar": ["Default-Dark-Mode"]
+}

@@ -1,0 +1,5 @@
+__pycache__/
+*.jar
+*.mrpack
+secrets/
+.env
