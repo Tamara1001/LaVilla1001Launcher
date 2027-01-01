@@ -814,5 +814,41 @@
   "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/wV79bLRS/Searchables-fabric-26.3-1.0.3.jar",
   "size": 79857,
   "26.3": true
+ },
+ {
+  "path": "mods/MouseTweaks-fabric-mc26.3-2.31.jar",
+  "version": "26.3-2.31-fabric",
+  "version_id": "LeMuMhLv",
+  "hashes": {
+   "sha1": "65c0f5588900e7ade476164ec4915bfab52c129a",
+   "sha512": "61c011308b5d1d0b2163473cbbc1ad0f1b3ac873b77e3e9ff67ccb437a946fbe5f34077281ebd2b91647324969d319f6499ac4b319cfcb9ea027bac47a52c081"
+  },
+  "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
+  "size": 74569,
+  "26.3": true
+ },
+ {
+  "path": "mods/shulkerboxtooltip-fabric-5.4.3+26.3.jar",
+  "version": "5.4.3+26.3-fabric",
+  "version_id": "60krd8u8",
+  "hashes": {
+   "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6",
+   "sha512": "e5c5dc22e1a7eb386a3e3499ad1ea0571f9992554d4bb023dc12b3a989e2389b65d4be337199ca842b6d194801f2340bcd976007eb4ab7440a3bdec4a0fbabf3"
+  },
+  "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/60krd8u8/shulkerboxtooltip-fabric-5.4.3%2B26.3.jar",
+  "size": 424841,
+  "26.3": true
+ },
+ {
+  "path": "mods/xaeroworldmap-fabric-26.3-1.47.10.jar",
+  "version": "fabric-26.3-1.47.10",
+  "version_id": "xmFrv3cZ",
+  "hashes": {
+   "sha1": "7191de596d3a0824d9b6f0e6887df57bf62caf30",
+   "sha512": "dfef772793b95af273bb2cc3a5e577f1c49c8a23acc242ec6be30e9533b61608006ef15f701844b2366e94554f0d50427dfa9566c5957e66d6f791a7b60de309"
+  },
+  "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/xmFrv3cZ/xaeroworldmap-fabric-26.3-1.47.10.jar",
+  "size": 1488734,
+  "26.3": true
  }
 ]

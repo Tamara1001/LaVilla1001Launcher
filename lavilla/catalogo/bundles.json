@@ -5,8 +5,8 @@
     { "id": "liviana", "nombre": "Liviana", "descripcion": "Para PCs flojas: optimización y voz.", "bundles": ["voz"] },
     { "id": "social", "nombre": "Social", "descripcion": "Voz, gestos y comodidades.", "recomendada": true, "bundles": ["voz", "emotes", "comodidades"] },
     { "id": "animada", "nombre": "Animada", "descripcion": "Animaciones, partículas y un mundo más lindo.", "bundles": ["voz", "emotes", "comodidades", "jugador", "criaturas", "particulas", "mundo", "shaders"] },
-    { "id": "survival", "nombre": "Survival", "descripcion": "Minimapa, recetas y comodidades para Survival.", "bundles": ["voz", "comodidades", "survival"] },
-    { "id": "tami", "nombre": "Tami", "descripcion": "Todo junto, como juega Tamara.", "bundles": ["voz", "emotes", "comodidades", "survival", "jugador", "criaturas", "particulas", "mundo", "shaders"] }
+    { "id": "survival", "nombre": "Survival", "descripcion": "Minimapa, recetas y comodidades para Survival.", "bundles": ["voz", "comodidades", "survival", "recetas"] },
+    { "id": "tami", "nombre": "Tami", "descripcion": "Todo junto, como juega Tamara.", "bundles": ["voz", "emotes", "comodidades", "survival", "recetas", "jugador", "criaturas", "particulas", "mundo", "shaders"] }
   ],
   "soloBeta": ["reportes"],
   "bundles": [
@@ -32,14 +32,20 @@
     },
     {
       "id": "survival", "nombre": "Survival",
-      "descripcion": "Minimapa y recetas.",
-      "archivos": ["xaerominimap", "jei-"]
+      "descripcion": "Minimapa, mapa del mundo, mover ítems rápido y ver adentro de los shulkers.",
+      "archivos": ["xaerominimap", "xaeroworldmap-fabric", "MouseTweaks-fabric-mc", "shulkerboxtooltip-fabric"],
+      "pendientes": ["Mouse Tweaks, Shulker Box Tooltip y el mapa del mundo: sin probar"]
+    },
+    {
+      "id": "recetas", "nombre": "Recetas (JEI)",
+      "descripcion": "Buscá cómo se hace cada ítem.",
+      "archivos": ["jei-"]
     },
     {
       "id": "jugador", "nombre": "Animaciones del jugador",
       "descripcion": "Tu personaje se mueve con más vida.",
       "archivos": ["entity_model_features", "entity_texture_features", "notenoughanimations", "emf_compat_core", "emf_compat_not_enough", "waveycapes", "FreshAnimations_", "FA+Player-"],
-      "pendientes": ["Touch'n Motion: falta resolver cómo distribuirlo"]
+      "pendientes": ["Touch'n Motion: no está en Modrinth, va en las releases con su licencia y el enlace a su código"]
     },
     {
       "id": "criaturas", "nombre": "Criaturas animadas",

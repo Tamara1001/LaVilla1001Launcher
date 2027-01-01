@@ -47,6 +47,7 @@ Una versión es una selección inicial de bundles. Después cada quien prende y 
 | Emotes | | ● | ● | | ● |
 | Comodidades | | ● | ● | ● | ● |
 | Survival | | | | ● | ● |
+| Recetas (JEI) | | | | ● | ● |
 | Animaciones del jugador | | | ● | | ● |
 | Criaturas animadas | | | ● | | ● |
 | Partículas y ambiente | | | ● | | ● |

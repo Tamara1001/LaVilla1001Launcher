@@ -19,6 +19,10 @@ Lo más nuevo arriba. «Tamara» = lo eligió ella; «Propuesta» = lo definió 
 | La beta sale sin cuentas premium | Tamara | La aprobación de Microsoft puede tardar |
 | Estilo con el arte aprobado de La Villa | Tamara | |
 | El staff ve quién usa el launcher; en torneos se exige; los mods de xray y freecam avisan sin bloquear | Tamara | Torneos con premios, sin invadir la privacidad |
+| Survival suma Mouse Tweaks, Shulker Box Tooltip y el mapa del mundo | Tamara | |
+| Jade queda afuera | Propuesta | Tamara no está segura; se puede sumar después |
+| JEI en un interruptor aparte | Propuesta | Tamara duda por el aviso del chat, que se puede apagar |
+| Touch'n Motion se reparte con el launcher | Propuesta | Su código sí está publicado, dentro del repositorio de EMF Compat |
 | Sincronización propia en vez de packwiz | Propuesta | packwiz-installer elige mod por mod, no por bundle, abre otra ventana y no publica versiones desde 2024 |
 | Sello por canales, leído por un plugin existente | Propuesta | No hay que escribir un plugin ni mandar la lista de mods |
 | HandShaker descartado | Propuesta | Manda la lista completa y un identificador de hardware |

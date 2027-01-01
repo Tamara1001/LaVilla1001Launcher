@@ -106,7 +106,7 @@ Una herramienta junta los dos en un `catalogo.json` que se sube como archivo de 
 
 - Solo se aceptan descargas `https` de `cdn.modrinth.com` y de las releases de este repositorio.
 - Toda `ruta` es relativa y queda dentro de la instancia; se rechazan `..`, unidades y rutas absolutas.
-- Los mods se bajan de Modrinth; no se vuelven a subir. Lo propio («marcas», Sello) va en las releases.
+- Los mods se bajan de Modrinth; no se vuelven a subir. Lo propio («marcas», Sello) y Touch'n Motion van en las releases.
 
 ### Sincronizar, al tocar Jugar
 
@@ -126,6 +126,7 @@ No se toca ningún archivo que no figure en el estado.
 - **Cuidado comprobado:** en `incompatibleResourcePacks` van solo los packs hechos para otra versión. Un pack compatible anotado ahí queda desactivado al abrir el juego.
 - Orden de packs: Fresh Animations abajo de sus complementos; FA+Player arriba.
 - Sodium lleva apagado «Use Entity Culling»: prendido, esconde los modelos 3D del servidor.
+- JEI lleva `recipeSyncWarningEnabled = false` (`config/jei/client/default/jei-client.ini`): si no, avisa en el chat en cada entrada que el servidor no le manda recetas. El aviso es cierto: JEI muestra las del juego, no las propias del servidor.
 - ModernFix no lleva `dynamic_resources`: fue la causa probable de un crash al dibujar ítems en exhibición.
 
 ### Memoria
@@ -149,5 +150,5 @@ En GitHub Actions. En un repositorio público, los equipos estándar de GitHub s
 ## Licencias
 
 - Launcher: GPL-3.0. Cada binario publicado tiene que tener su código a la vista: la etiqueta de la release.
-- **Touch'n Motion** es GPLv3, está solo en CurseForge y no encontramos su código publicado. No se redistribuye en público hasta resolverlo ([PREGUNTAS](PREGUNTAS.md)).
+- **Touch'n Motion** es GPLv3 y no está en Modrinth. Se puede repartir sin cambios, junto con la licencia y el enlace a [su código](https://github.com/victorkozhokin/emf-compat/tree/main/extensions/touch_n_motion). Usamos la 1.0.4, que no tiene etiqueta propia ahí: antes de publicar, anotar el commit que le corresponde o pasar a la 1.0.5 (etiqueta `v2.4.0`).
 - «Full Brightness Toggle» tiene todos los derechos reservados; para gamma conviene `gamma-utils` (LGPL-3.0).

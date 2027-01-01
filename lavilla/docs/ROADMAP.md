@@ -61,7 +61,7 @@ La prueba mínima se puede adelantar: no depende del launcher.
 ## Etapa 6 — Beta con amigos
 
 - [ ] Instalador, portable y actualización del propio launcher.
-- [ ] Resolver Touch'n Motion (PREGUNTAS).
+- [ ] Subir Touch'n Motion a la release, con su licencia y el enlace a su código.
 - [ ] Página de descarga, con el aviso de Windows explicado y los SHA-256.
 - [ ] Entre cinco y diez personas, con PCs distintas; errores anotados como *issues*.
 
